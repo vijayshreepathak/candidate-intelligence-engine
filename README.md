@@ -8,6 +8,8 @@
 [![Pydantic](https://img.shields.io/badge/models-Pydantic%20v2-e92063.svg)](https://docs.pydantic.dev/)
 
 > **Author:** [vijayshree](https://github.com/vijayshreepathak)  
+> **Email:** [vijayshree9646@gmail.com](mailto:vijayshree9646@gmail.com)  
+> **LinkedIn:** [linkedin.com/in/vijayshreevaibhav](https://www.linkedin.com/in/vijayshreevaibhav)  
 > **Repository:** [github.com/vijayshreepathak/candidate-intelligence-engine](https://github.com/vijayshreepathak/candidate-intelligence-engine)
 
 A production-oriented **multi-source candidate data transformation engine** that ingests heterogeneous recruiting inputs, resolves identity across sources, merges conflicting values with explainable policies, and exports a canonical candidate profile with full provenance and confidence scoring.
@@ -810,6 +812,8 @@ Edge cases tested: malformed inputs, missing files, cross-source conflicts, conf
 ## License
 
 MIT © [vijayshree](https://github.com/vijayshreepathak)
+
+**Contact:** [vijayshree9646@gmail.com](mailto:vijayshree9646@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vijayshreevaibhav)
 
 ---
 
