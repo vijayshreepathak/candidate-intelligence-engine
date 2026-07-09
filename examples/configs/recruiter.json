@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "source_weights": {
+    "ats_json": 0.95,
+    "recruiter_csv": 0.90,
+    "github_api": 0.82,
+    "resume_pdf": 0.78,
+    "recruiter_notes": 0.55
+  },
+  "include_overall_confidence": true,
+  "include_provenance": false,
+  "on_missing_default": "null",
+  "fields": [
+    {
+      "name": "name",
+      "from": "full_name",
+      "type": "string"
+    },
+    {
+      "name": "email",
+      "from": "emails[0]",
+      "type": "string",
+      "normalize": "email"
+    },
+    {
+      "name": "phone",
+      "from": "phones[0]",
+      "type": "string"
+    },
+    {
+      "name": "title",
+      "from": "headline",
+      "type": "string",
+      "on_missing": "null"
+    },
+    {
+      "name": "top_skills",
+      "from": "skills",
+      "type": "array",
+      "transform": "skill_names",
+      "on_missing": "omit"
+    }
+  ]
+}

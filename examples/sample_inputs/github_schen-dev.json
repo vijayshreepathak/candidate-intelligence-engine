@@ -1,0 +1,33 @@
+{
+  "login": "schen-dev",
+  "name": "Sarah Chen",
+  "email": "sarah.chen@gmail.com",
+  "bio": "Full-stack developer | Python enthusiast | Open source contributor",
+  "location": "San Francisco, CA",
+  "company": "@TechCorp",
+  "blog": "https://sarahchen.dev",
+  "public_repos": 42,
+  "followers": 156,
+  "_repos": [
+    {
+      "name": "ml-pipeline",
+      "language": "Python",
+      "topics": ["machine-learning", "data-engineering"]
+    },
+    {
+      "name": "react-dashboard",
+      "language": "JavaScript",
+      "topics": ["react", "typescript", "dashboard"]
+    },
+    {
+      "name": "k8s-deploy",
+      "language": "Go",
+      "topics": ["kubernetes", "devops", "infrastructure"]
+    },
+    {
+      "name": "api-gateway",
+      "language": "Python",
+      "topics": ["microservices", "rest-api"]
+    }
+  ]
+}

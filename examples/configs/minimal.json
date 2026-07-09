@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "include_overall_confidence": false,
+  "include_provenance": false,
+  "on_missing_default": "omit",
+  "fields": [
+    {
+      "name": "id",
+      "from": "candidate_id",
+      "type": "string"
+    },
+    {
+      "name": "name",
+      "from": "full_name",
+      "type": "string"
+    },
+    {
+      "name": "email",
+      "from": "emails[0]",
+      "type": "string"
+    }
+  ]
+}

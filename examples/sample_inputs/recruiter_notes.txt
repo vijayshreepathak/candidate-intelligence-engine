@@ -1,0 +1,16 @@
+Candidate: Sarah Chen
+Email: sarah.chen@techcorp.com
+
+Strong recommendation for Senior SWE role. Demonstrated expertise in Python and
+distributed systems during technical interview. Communication skills excellent.
+
+Skills observed: Python, JavaScript, React, AWS, system design
+Rating: 4.5/5
+
+Notes from phone screen (2024-01-15):
+- 8 years experience, primarily backend with growing frontend skills
+- Led migration to Kubernetes at current company
+- Looking for staff-level opportunities
+- Salary expectation: $180-200K base
+
+Recommendation: STRONG YES - proceed to onsite

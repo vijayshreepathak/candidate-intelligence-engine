@@ -1,0 +1,47 @@
+{
+  "candidateName": "Sarah Chen",
+  "email": "sarah.chen@techcorp.com",
+  "phoneNumbers": ["+14155550142", "415-555-0199"],
+  "currentCompany": "TechCorp Inc",
+  "currentTitle": "Senior Software Engineer",
+  "location": "San Francisco, California, United States",
+  "skills": ["Python", "JavaScript", "React", "AWS", "Kubernetes", "PostgreSQL"],
+  "linkedinUrl": "https://www.linkedin.com/in/sarahchen",
+  "githubUrl": "https://github.com/schen-dev",
+  "yearsOfExperience": 8,
+  "summary": "Full-stack engineer with 8 years of experience building scalable web applications",
+  "experience": [
+    {
+      "company": "TechCorp Inc",
+      "title": "Senior Software Engineer",
+      "start_date": "2020-03",
+      "end_date": "present"
+    },
+    {
+      "company": "StartupXYZ",
+      "title": "Software Engineer",
+      "start_date": "2017-06",
+      "end_date": "2020-02"
+    },
+    {
+      "company": "DataFlow Systems",
+      "title": "Junior Developer",
+      "start_date": "2015-08",
+      "end_date": "2017-05"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Stanford University",
+      "degree": "M.S. Computer Science",
+      "start_date": "2013",
+      "end_date": "2015"
+    },
+    {
+      "institution": "UC Berkeley",
+      "degree": "B.S. Computer Science",
+      "start_date": "2009",
+      "end_date": "2013"
+    }
+  ]
+}

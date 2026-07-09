@@ -1,0 +1,89 @@
+{
+  "version": "1.0",
+  "source_weights": {
+    "ats_json": 0.95,
+    "recruiter_csv": 0.90,
+    "github_api": 0.82,
+    "resume_pdf": 0.78,
+    "recruiter_notes": 0.55
+  },
+  "include_overall_confidence": true,
+  "include_provenance": true,
+  "include_merge_report": false,
+  "on_missing_default": "null",
+  "fields": [
+    {
+      "name": "candidate_id",
+      "from": "candidate_id",
+      "type": "string"
+    },
+    {
+      "name": "full_name",
+      "from": "full_name",
+      "type": "string",
+      "on_missing": "null"
+    },
+    {
+      "name": "primary_email",
+      "from": "emails[0]",
+      "type": "string",
+      "normalize": "email",
+      "on_missing": "null"
+    },
+    {
+      "name": "all_emails",
+      "from": "emails",
+      "type": "array",
+      "on_missing": "omit"
+    },
+    {
+      "name": "primary_phone",
+      "from": "phones[0]",
+      "type": "string",
+      "on_missing": "null"
+    },
+    {
+      "name": "location",
+      "from": "location",
+      "type": "object",
+      "on_missing": "null"
+    },
+    {
+      "name": "headline",
+      "from": "headline",
+      "type": "string",
+      "on_missing": "null"
+    },
+    {
+      "name": "years_experience",
+      "from": "years_experience",
+      "type": "float",
+      "on_missing": "null"
+    },
+    {
+      "name": "skills",
+      "from": "skills",
+      "type": "array",
+      "transform": "skill_names",
+      "on_missing": "omit"
+    },
+    {
+      "name": "experience",
+      "from": "experience",
+      "type": "array",
+      "on_missing": "omit"
+    },
+    {
+      "name": "education",
+      "from": "education",
+      "type": "array",
+      "on_missing": "omit"
+    },
+    {
+      "name": "links",
+      "from": "links",
+      "type": "object",
+      "on_missing": "omit"
+    }
+  ]
+}

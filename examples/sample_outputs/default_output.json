@@ -1,0 +1,1240 @@
+{
+  "all_emails": [
+    "sarah.chen@techcorp.com",
+    "sarah.chen@gmail.com"
+  ],
+  "candidate_id": "01b704c0fb80108b",
+  "experience": [
+    {
+      "company": "TechCorp Inc",
+      "confidence": {
+        "contributing_sources": [
+          "ats_json"
+        ],
+        "cross_source_agreement": 0.0,
+        "normalization_success": true,
+        "reason": "From ats_json",
+        "score": 0.9025,
+        "validation_score": 1.0
+      },
+      "description": null,
+      "end_date": null,
+      "is_current": true,
+      "sources": [
+        "ats_json"
+      ],
+      "start_date": "2020-03",
+      "title": "Senior Software Engineer"
+    },
+    {
+      "company": "StartupXYZ",
+      "confidence": {
+        "contributing_sources": [
+          "ats_json"
+        ],
+        "cross_source_agreement": 0.0,
+        "normalization_success": true,
+        "reason": "From ats_json",
+        "score": 0.9025,
+        "validation_score": 1.0
+      },
+      "description": null,
+      "end_date": "2020-02",
+      "is_current": false,
+      "sources": [
+        "ats_json"
+      ],
+      "start_date": "2017-06",
+      "title": "Software Engineer"
+    },
+    {
+      "company": "DataFlow Systems",
+      "confidence": {
+        "contributing_sources": [
+          "ats_json"
+        ],
+        "cross_source_agreement": 0.0,
+        "normalization_success": true,
+        "reason": "From ats_json",
+        "score": 0.9025,
+        "validation_score": 1.0
+      },
+      "description": null,
+      "end_date": "2017-05",
+      "is_current": false,
+      "sources": [
+        "ats_json"
+      ],
+      "start_date": "2015-08",
+      "title": "Junior Developer"
+    }
+  ],
+  "full_name": "Sarah Chen",
+  "headline": "Full-stack engineer with 8 years of experience building scalable web applications",
+  "links": {
+    "github": "https://github.com/schen-dev",
+    "linkedin": "https://linkedin.com/in/sarahchen",
+    "portfolio": "https://sarahchen.dev"
+  },
+  "location": {
+    "city": "San Francisco",
+    "country_code": "US",
+    "raw": "San Francisco, California, United States",
+    "region": "CA"
+  },
+  "overall_confidence": 0.7804390384615385,
+  "primary_email": "sarah.chen@techcorp.com",
+  "primary_phone": "+14155550142",
+  "provenance": [
+    {
+      "chain": [
+        "extraction",
+        "normalize:text",
+        "merge_highest_priority"
+      ],
+      "confidence": 0.9025,
+      "field": "full_name",
+      "method": "merge_highest_priority",
+      "normalization_steps": [
+        "normalize:text"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:text",
+        "merge_highest_priority"
+      ],
+      "source": "ats_json",
+      "value": "Sarah Chen"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:email",
+        "merge_union"
+      ],
+      "confidence": 0.9025,
+      "field": "emails",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:email"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:email",
+        "merge_union"
+      ],
+      "source": "ats_json",
+      "value": "sarah.chen@techcorp.com"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:email",
+        "merge_union"
+      ],
+      "confidence": 0.6723999999999999,
+      "field": "emails",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:email"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:email",
+        "merge_union"
+      ],
+      "source": "github_api",
+      "value": "sarah.chen@gmail.com"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:phone",
+        "merge_highest_confidence"
+      ],
+      "confidence": 0.9025,
+      "field": "phones",
+      "method": "merge_highest_confidence",
+      "normalization_steps": [
+        "normalize:phone"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:phone",
+        "merge_highest_confidence"
+      ],
+      "source": "ats_json",
+      "value": "+14155550142"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:phone",
+        "merge_highest_confidence"
+      ],
+      "confidence": 0.9025,
+      "field": "phones",
+      "method": "merge_highest_confidence",
+      "normalization_steps": [
+        "normalize:phone"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:phone",
+        "merge_highest_confidence"
+      ],
+      "source": "ats_json",
+      "value": "+14155550199"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:text",
+        "merge_highest_priority"
+      ],
+      "confidence": 0.9025,
+      "field": "headline",
+      "method": "merge_highest_priority",
+      "normalization_steps": [
+        "normalize:text"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:text",
+        "merge_highest_priority"
+      ],
+      "source": "ats_json",
+      "value": "Full-stack engineer with 8 years of experience building scalable web applications"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:date",
+        "merge_timeline"
+      ],
+      "confidence": 0.9025,
+      "field": "experience",
+      "method": "merge_timeline",
+      "normalization_steps": [
+        "normalize:date"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:date",
+        "merge_timeline"
+      ],
+      "source": "ats_json",
+      "value": "Senior Software Engineer @ TechCorp Inc"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:date",
+        "merge_timeline"
+      ],
+      "confidence": 0.9025,
+      "field": "experience",
+      "method": "merge_timeline",
+      "normalization_steps": [
+        "normalize:date"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:date",
+        "merge_timeline"
+      ],
+      "source": "ats_json",
+      "value": "Software Engineer @ StartupXYZ"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:date",
+        "merge_timeline"
+      ],
+      "confidence": 0.9025,
+      "field": "experience",
+      "method": "merge_timeline",
+      "normalization_steps": [
+        "normalize:date"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:date",
+        "merge_timeline"
+      ],
+      "source": "ats_json",
+      "value": "Junior Developer @ DataFlow Systems"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:country",
+        "normalize:state",
+        "merge_highest_confidence"
+      ],
+      "confidence": 0.9025,
+      "field": "location",
+      "method": "merge_highest_confidence",
+      "normalization_steps": [
+        "normalize:country",
+        "normalize:state"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:country",
+        "normalize:state",
+        "merge_highest_confidence"
+      ],
+      "source": "ats_json",
+      "value": "San Francisco, California, United States"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:linkedin",
+        "merge_union"
+      ],
+      "confidence": 0.85,
+      "field": "links",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:linkedin"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:linkedin",
+        "merge_union"
+      ],
+      "source": "ats_json",
+      "value": "https://www.linkedin.com/in/sarahchen"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:github",
+        "merge_union"
+      ],
+      "confidence": 0.85,
+      "field": "links",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:github"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:github",
+        "merge_union"
+      ],
+      "source": "ats_json",
+      "value": "https://github.com/schen-dev"
+    },
+    {
+      "chain": [
+        "extraction",
+        "merge_union"
+      ],
+      "confidence": 0.85,
+      "field": "links",
+      "method": "merge_union",
+      "normalization_steps": [],
+      "pipeline_chain": [
+        "extraction",
+        "merge_union"
+      ],
+      "source": "github_api",
+      "value": "https://sarahchen.dev"
+    },
+    {
+      "chain": [
+        "extraction",
+        "normalize:linkedin",
+        "merge_union"
+      ],
+      "confidence": 0.85,
+      "field": "links",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:linkedin"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:linkedin",
+        "merge_union"
+      ],
+      "source": "recruiter_csv",
+      "value": "https://linkedin.com/in/sarahchen"
+    },
+    {
+      "chain": [
+        "extraction",
+        "merge_highest_confidence"
+      ],
+      "confidence": 0.9025,
+      "field": "years_experience",
+      "method": "merge_highest_confidence",
+      "normalization_steps": [],
+      "pipeline_chain": [
+        "extraction",
+        "merge_highest_confidence"
+      ],
+      "source": "ats_json",
+      "value": 8.0
+    },
+    {
+      "agreement_count": 4,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.9025,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.8,
+        "normalization_success": true,
+        "reason": "Confirmed by 4 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "ats_json",
+      "sources": [
+        "ats_json",
+        "github_api",
+        "recruiter_csv",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Python"
+    },
+    {
+      "agreement_count": 4,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.9025,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.8,
+        "normalization_success": true,
+        "reason": "Confirmed by 4 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "ats_json",
+      "sources": [
+        "ats_json",
+        "github_api",
+        "recruiter_csv",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "JavaScript"
+    },
+    {
+      "agreement_count": 4,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.9025,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.8,
+        "normalization_success": true,
+        "reason": "Confirmed by 4 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "ats_json",
+      "sources": [
+        "ats_json",
+        "github_api",
+        "recruiter_csv",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "React"
+    },
+    {
+      "agreement_count": 3,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.9025,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.6,
+        "normalization_success": true,
+        "reason": "Confirmed by 3 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "ats_json",
+      "sources": [
+        "ats_json",
+        "recruiter_csv",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Amazon Web Services"
+    },
+    {
+      "agreement_count": 3,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.9025,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.6,
+        "normalization_success": true,
+        "reason": "Confirmed by 3 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "ats_json",
+      "sources": [
+        "ats_json",
+        "github_api",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Kubernetes"
+    },
+    {
+      "agreement_count": 2,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.9025,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.4,
+        "normalization_success": true,
+        "reason": "Confirmed by 2 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "ats_json",
+      "sources": [
+        "ats_json",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "PostgreSQL"
+    },
+    {
+      "agreement_count": 2,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.81,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.4,
+        "normalization_success": true,
+        "reason": "Confirmed by 2 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "recruiter_csv",
+      "sources": [
+        "recruiter_csv",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Docker"
+    },
+    {
+      "agreement_count": 2,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.5043,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.4,
+        "normalization_success": true,
+        "reason": "Confirmed by 2 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "github_api",
+      "sources": [
+        "github_api",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Go"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.5043,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From github_api",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "github_api",
+      "sources": [
+        "github_api"
+      ],
+      "total_sources": 5,
+      "value": "Data-Engineering"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.5043,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From github_api",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "github_api",
+      "sources": [
+        "github_api"
+      ],
+      "total_sources": 5,
+      "value": "DevOps"
+    },
+    {
+      "agreement_count": 2,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.5043,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.4,
+        "normalization_success": true,
+        "reason": "Confirmed by 2 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "github_api",
+      "sources": [
+        "github_api",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Machine Learning"
+    },
+    {
+      "agreement_count": 2,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.5043,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.4,
+        "normalization_success": true,
+        "reason": "Confirmed by 2 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "github_api",
+      "sources": [
+        "github_api",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Microservices"
+    },
+    {
+      "agreement_count": 2,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.5043,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.4,
+        "normalization_success": true,
+        "reason": "Confirmed by 2 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "github_api",
+      "sources": [
+        "github_api",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "REST API"
+    },
+    {
+      "agreement_count": 2,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.5043,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.4,
+        "normalization_success": true,
+        "reason": "Confirmed by 2 sources",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "github_api",
+      "sources": [
+        "github_api",
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "TypeScript"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "MongoDB"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Scrum"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Scala"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Apache Kafka"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Node.js"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "SQL"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Java"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Django"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Redis"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Agile"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "Git"
+    },
+    {
+      "agreement_count": 1,
+      "chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "confidence": 0.42588,
+      "confidence_breakdown": {
+        "cross_source_agreement": 0.2,
+        "normalization_success": true,
+        "reason": "From resume_pdf",
+        "validation_score": 1.0
+      },
+      "field": "skills",
+      "method": "merge_union",
+      "normalization_steps": [
+        "normalize:skill"
+      ],
+      "pipeline_chain": [
+        "extraction",
+        "normalize:skill",
+        "merge_union"
+      ],
+      "source": "resume_pdf",
+      "sources": [
+        "resume_pdf"
+      ],
+      "total_sources": 5,
+      "value": "CI/CD"
+    }
+  ],
+  "skills": [
+    "Python",
+    "JavaScript",
+    "React",
+    "Amazon Web Services",
+    "Kubernetes",
+    "PostgreSQL",
+    "Docker",
+    "Go",
+    "Data-Engineering",
+    "DevOps",
+    "Machine Learning",
+    "Microservices",
+    "REST API",
+    "TypeScript",
+    "MongoDB",
+    "Scrum",
+    "Scala",
+    "Apache Kafka",
+    "Node.js",
+    "SQL",
+    "Java",
+    "Django",
+    "Redis",
+    "Agile",
+    "Git",
+    "CI/CD"
+  ],
+  "years_experience": 8.0
+}
